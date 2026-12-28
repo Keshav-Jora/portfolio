@@ -1,0 +1,22 @@
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated build output
+node_modules/
+dist/
+build/
+.vercel/
+coverage/
+playwright-report/
+test-results/
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+
+# Original local photo archive; the optimized image files are tracked separately.
+/assets/keshav-photo.zip

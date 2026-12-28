@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Greenovation collection and segregation process illustration</title>
+  <desc id="desc">An illustrative high-level process from waste collection to separation and onward handling. It does not depict specific hardware.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#10201F"/><stop offset="1" stop-color="#07100F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#00D6C5"/><stop offset="1" stop-color="#13A89A"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" rx="20" fill="url(#bg)"/>
+  <path d="M180 300h600" fill="none" stroke="#35524C" stroke-width="3" stroke-dasharray="8 12"/>
+  <g fill="#10201F" stroke="#35524C" stroke-width="2">
+    <rect x="72" y="166" width="228" height="268" rx="10"/>
+    <rect x="366" y="166" width="228" height="268" rx="10"/>
+    <rect x="660" y="166" width="228" height="268" rx="10"/>
+  </g>
+  <g fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 250h68l-8 84h-52zM139 250h90M162 232h44"/>
+    <path d="M452 252h56l-9 72h-38zM442 252h76M460 232h40"/>
+    <path d="M733 240h82M733 270h82M733 300h58M733 330h70"/>
+  </g>
+  <g fill="#EAF5F2" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="186" y="374" font-size="18" font-weight="700">COLLECTION</text>
+    <text x="480" y="374" font-size="18" font-weight="700">SEGREGATION</text>
+    <text x="774" y="374" font-size="18" font-weight="700">NEXT HANDLING</text>
+    <text x="186" y="402" fill="#AEBDB8" font-size="13">waste collection</text>
+    <text x="480" y="402" fill="#AEBDB8" font-size="13">separate by category</text>
+    <text x="774" y="402" fill="#AEBDB8" font-size="13">prepared for next step</text>
+  </g>
+  <g fill="#00D6C5"><path d="m319 290 18 10-18 10z"/><path d="m613 290 18 10-18 10z"/></g>
+  <text x="72" y="96" fill="#00D6C5" font-family="monospace" font-size="14" letter-spacing="3">GREENOVATION 3.0 / PROCESS ILLUSTRATION</text>
+</svg>

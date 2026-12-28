@@ -1,144 +1,62 @@
-# Keshav Jora — Portfolio V2
+# Keshav Jora | Software Engineering Portfolio
 
-> Personal portfolio website for Keshav Jora, B.Tech CSE student at ICFAI University, Jaipur.  
-> Built with vanilla HTML, CSS, and JavaScript — no frameworks, no build step.
+A responsive portfolio for Keshav Jora, a Computer Science and Engineering student at ICFAI University Jaipur. It presents practical work across web development, applied AI, embedded systems and interactive media.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-4f46e5?style=flat-square)](https://keshav-jora.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/keshav-j-ab6bb1375)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-1a1f36?style=flat-square&logo=github)](https://github.com/keshav-jora)
+**Live site:** [keshav-jora.github.io/portfolio](https://keshav-jora.github.io/portfolio/) · **GitHub:** [Keshav-Jora](https://github.com/Keshav-Jora) · **LinkedIn:** [keshav-j-ab6bb1375](https://www.linkedin.com/in/keshav-j-ab6bb1375/) · **Email:** [kesujora01@gmail.com](mailto:kesujora01@gmail.com)
 
----
+The existing `assets/portfolio-cover.jpg` depicts an older portfolio version, so it is not presented as a preview of the current page. A fresh capture is pending browser access.
 
-## Overview
+## Experience
 
-A clean, responsive personal portfolio showcasing my projects, skills, certifications, and experience. Designed to feel like a polished product while staying lightweight and easy to maintain.
+- A light editorial foundation with restrained teal accents and selected dark technical panels.
+- Fine-pointer hero depth on the existing sculpture and genuine portrait, with touch and reduced-motion fallbacks.
+- A technology logo strip backed by local SVG assets and evidence-matched skill groups.
+- Seven project entries with expandable implementation, decisions, challenges and limitations.
+- A source-aware architecture explorer with project-specific diagrams and workflows. The page does not run the separate `scene.js` file; that file currently has no reference from the HTML.
+- A CSS architecture sketch for CareerOS Lite; project artwork elsewhere is labelled as illustration or concept.
+- Responsive project filters and a horizontal rail with touch scrolling, mouse dragging, keyboard arrows and previous/next controls.
+- Theme toggle, active navigation, scroll progress, back-to-top, visible focus, reduced-motion support and a short skippable intro.
+- Contact form validates name, email and message, then sends a POST request to the configured Formspree endpoint. Provider acceptance is shown to the visitor; mailbox delivery has not been independently confirmed. A direct email link and copy-email button are also available.
 
-The entire site is a single-page application with no dependencies — just three files and an assets folder. All content lives in a `DATA` object inside `script.js`, so adding a new project, certification, or skill requires editing one place only.
+## Local preview
 
----
+From this repository root, run:
 
-## Features
-
-- **Two-column hero** with professional photo and live CareerOS Lite preview
-- **Scroll-triggered section reveals** via `IntersectionObserver` — no libraries
-- **Animated hero background** with slow-drifting radial gradient blobs
-- **Mouse parallax** on the hero — blobs follow the cursor gently
-- **Active navigation indicator** that updates as the user scrolls
-- **CareerOS flagship showcase** — browser-frame mockup, screenshot gallery with tab switching, feature cards, development challenges, key learnings, and future roadmap
-- **About cards** — education, CGPA, current focus, hackathons, and availability at a glance
-- **Stagger-animated skills grid** and certificate vault
-- **Animated timeline** for experience entries (slides in from alternating sides)
-- **Contact form** that pre-fills a `mailto:` with the user's message
-- **Premium micro-interactions** — button press feedback, card lift on hover, icon spin on contact cards
-- Fully responsive down to mobile with `prefers-reduced-motion` support
-
----
-
-## Tech Stack
-
-| Layer      | Technology                              |
-|------------|-----------------------------------------|
-| Markup     | HTML5 (semantic)                        |
-| Styling    | CSS3 — custom properties, `@keyframes`, `IntersectionObserver`, `backdrop-filter` |
-| Scripting  | Vanilla JavaScript (ES5-compatible)     |
-| Fonts      | Google Fonts — Poppins (300–800)        |
-| Hosting    | GitHub Pages                            |
-| Assets     | PNG images (photo + CareerOS screenshot)|
-
-No npm. No bundler. No framework. Opens directly in any browser.
-
----
-
-## Folder Structure
-
-```
-portfolio/
-├── index.html                  # All markup — no inline styles or scripts
-├── style.css                   # Design tokens, layout, animations, responsive rules
-├── script.js                   # DATA layer + render engine + all interactions
-└── assets/
-    ├── keshav-photo.png        # Professional profile photo
-    └── careeros-dashboard.png  # CareerOS Lite screenshot
+```powershell
+python -m http.server 8000
 ```
 
-### How content is organised
+Then open <http://127.0.0.1:8000/>. Stop the server with `Ctrl+C`.
 
-All site content — skills, projects, certifications, experience, and contact links — is declared in a single `DATA` object at the top of `script.js`. The render engine below it reads the object and builds the DOM automatically. To update the site:
+## Structure
 
-- **Add a skill** → append a string to `DATA.skills`
-- **Add a certification** → append an object to `DATA.certifications`
-- **Add an experience entry** → append an object to `DATA.experience`
-- **Update contact info** → edit `DATA.contact`
-
-No HTML needs to be touched for content changes.
-
----
-
-## Installation
-
-Clone the repository and open the site locally — no install step required.
-
-```bash
-git clone https://github.com/keshav-jora/portfolio.git
-cd portfolio
+```text
+index.html                Semantic page content
+style.css                 Tokens, responsive layout, visuals and motion
+refinements.css           Later responsive and interaction refinements
+script.js                 Project data and page interactions
+.gitignore                Local credentials, generated output and private photo archive exclusions
+assets/                   Original and optimized images, favicon and project media
+docs/                     Audit, design system, motion, interaction and QA records
 ```
 
-Then open `index.html` in any browser:
+The page uses native HTML, CSS and JavaScript with no package manifest or build step. It does not depend on React, Three.js or a runtime 3D engine. Some project artwork is explicitly labelled as illustrative. Formspree is an external service configured by the public form endpoint in `index.html`; do not add account credentials to this repository.
 
-```bash
-# macOS
-open index.html
+## Validation
 
-# Linux
-xdg-open index.html
-
-# Windows
-start index.html
+```powershell
+node --check script.js
+git diff --check
 ```
 
-Or use a local dev server for a closer match to production:
+The project has no automated test runner or HTML validator configured. Browser-based checks should be run against a local static server and recorded with the tested browser, viewport and interactions.
 
-```bash
-# Python (no install needed)
-python3 -m http.server 8000
-# then visit http://localhost:8000
-```
+## GitHub Pages
 
----
-
-## Live Demo
-
-**[keshav-jora.github.io/portfolio](https://keshav-jora.github.io/portfolio/)**
-
----
-
-## Projects Featured
-
-### CareerOS Lite *(Flagship)*
-A productivity dashboard for students to manage internships, certifications, coding progress, milestones, and notes in one place. Built with React 18, Recharts, Lucide React, and LocalStorage. Live at [career-os-lite.vercel.app](https://career-os-lite.vercel.app/) · [GitHub](https://github.com/Keshav-Jora/CareerOS-Lite)
-
-### Smart Waste Impact Analyzer *(EcoCalc)*
-A web app for analysing environmental impact of waste using real lifecycle emission factors. Built with HTML, CSS, JavaScript, and Python. Presented at **Greenovation 3.0**, a national-level sustainability hackathon.
-
----
-
-## Contact
-
-| Channel  | Link |
-|----------|------|
-| Email    | [kesujora01@gmail.com](mailto:kesujora01@gmail.com) |
-| LinkedIn | [linkedin.com/in/keshav-j-ab6bb1375](https://www.linkedin.com/in/keshav-j-ab6bb1375) |
-| GitHub   | [github.com/keshav-jora](https://github.com/keshav-jora) |
-| Portfolio| [keshav-jora.github.io/portfolio](https://keshav-jora.github.io/portfolio/) |
-
----
+The site is a static root-level project. To publish a reviewed release, use the repository's existing GitHub Pages configuration (Settings → Pages) and verify the publishing source before changing it. Confirm all root-relative assets and the contact form in the published site. This README does not change Pages settings or publish a release.
 
 ## License
 
-This project is open source under the [MIT License](LICENSE).  
-You are free to use the code structure as a reference — please do not copy personal content (photos, bio, project descriptions) without permission.
+No `LICENSE` file is present in this repository, so no open-source license is declared here.
 
-
----
-
-*Built with HTML, CSS & JS · Portfolio V2 · © 2026 Keshav Jora*
+See [the repository audit](docs/GITHUB_REPOSITORY_AUDIT.md) and [release checklist](docs/RELEASE_CHECKLIST.md) for the current local audit scope and release checks.
