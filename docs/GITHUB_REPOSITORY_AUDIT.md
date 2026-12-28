@@ -4,7 +4,9 @@
 **Portfolio repository:** `Keshav-Jora/portfolio`
 **Work branch:** `release/portfolio-final-cleanup`
 **Base:** `719df192392a9ec8ed370b8034df9900b4fc7a66`
-**Last successfully pushed release commit at start of this follow-up:** `cf8cee8` (branch tracks `origin/release/portfolio-final-cleanup`)
+**Current release branch tip before this documentation follow-up:** `adeb742dc6877b648471e2fbd1a8c28123e669e3` (`origin/release/portfolio-final-cleanup`)
+**Pull request:** #1, from `release/portfolio-final-cleanup` to `main` (open; not merged)
+**GitHub Pages source:** verified as deploying from `main` at the repository root
 
 ## Scope and evidence limits
 
@@ -36,10 +38,10 @@ Accordingly, this is a complete local portfolio audit and a partial public-docum
 - Project details and architecture content are rendered from `DATA` in `script.js`. The reviewed entries include seven projects; some entries are team work, concepts, or explicitly labelled illustrations rather than independently deployed applications.
 - The contact form posts `name`, `email`, and `message` to `https://formspree.io/f/xrpkjevp`, validates fields, has a honeypot, pending/success/error states and duplicate-submit protection. A previous local provider request received HTTP 200, which establishes Formspree acceptance only; recipient configuration and inbox delivery cannot be confirmed without the account.
 - The README and `docs/FORM_SETUP.md` describe the Formspree POST implementation and distinguish provider acceptance from confirmed inbox delivery. Older untracked QA reports still contain historical mailto-only claims or cite `redesign/electric-editorial`; treat them as dated evidence, not current implementation truth.
-- The release branch has been pushed successfully and is tracking its remote. The README preview/status follow-up was pushed in `af322b7`. `main` remains at the recorded base; no merge or deployment occurred. Existing unrelated/untracked user files remain preserved locally.
-- An existing 1440 x 900 desktop screenshot at `docs/qa-screenshots/hero-orbital-desktop.png` matches the current hero portrait and artwork. A matching mobile hero capture also exists. These are earlier viewport captures, not fresh browser tests of the full site.
-- The README now uses that desktop hero screenshot. `index.html` still points Open Graph and Twitter previews at the older `assets/portfolio-cover.jpg`; its write is blocked because Windows reports `ERROR_USER_MAPPED_FILE` ("user-mapped section open").
-- The repository has no `.github/workflows` directory. GitHub Pages settings and the Pages API were inaccessible from this workspace, so whether Pages publishes from `main` root or another source is unknown.
+- The release branch is pushed and tracks `origin/release/portfolio-final-cleanup`. Preview metadata was corrected in `adeb742` (`adeb742dc6877b648471e2fbd1a8c28123e669e3`): Open Graph and Twitter now use `https://keshav-jora.github.io/portfolio/docs/qa-screenshots/hero-orbital-desktop.png` with PNG type and 1440 × 900 dimensions. PR #1 targets `main` and remains unmerged. GitHub Pages is configured to publish from `main` / repository root. No merge or deployment has occurred.
+- An existing 1440 × 900 desktop screenshot at `docs/qa-screenshots/hero-orbital-desktop.png` matches the current hero portrait and artwork. These captures are not fresh browser tests of the full site.
+- The outdated Open Graph and Twitter preview references were corrected in `adeb742`. The preview points to the current hero screenshot and the metadata now declares PNG and 1440 × 900.
+- GitHub Pages publishing source is verified as `main` / repository root. The repository has no `.github/workflows` directory.
 
 ## Local checks performed
 
@@ -47,7 +49,7 @@ Accordingly, this is a complete local portfolio audit and a partial public-docum
 - `node --check scene.js`: passed; this only checks syntax, not runtime use.
 - `git diff --check`: passed with Git line-ending notices only.
 - Static `index.html` local path and fragment scan: 31 local references and 16 fragment links checked; no missing path or target was reported.
-- Fresh headless Chrome and Edge runs were attempted; both GPU processes crashed before page capture. No browser console/network inspection or interaction automation was possible. No standalone HTML validator is installed. Live URL checks and actual mailbox delivery were not verified. The existing hero screenshots are not evidence of fresh full-site testing.
+- Fresh headless Chrome and Edge runs were attempted; both GPU processes crashed before page capture. Fresh desktop/mobile browser QA, browser console/network inspection, and interaction automation remain pending. No standalone HTML validator is installed. Live URL checks and actual mailbox delivery were not verified. Existing screenshots are not evidence of fresh full-site testing.
 
 ## Documentation changes
 
@@ -65,5 +67,6 @@ The profile README, contribution-snake workflow, profile settings, and pins were
 2. Inspect source, configs, dependencies, environment examples, licenses, screenshots, links, and secret exposure before changing any README.
 3. Verify CareerOS's advertised server-side AI routing and the claim repository's setup file against source.
 4. Inspect the profile README and existing workflows before preparing contribution-snake changes.
-5. Run fresh browser and HTML checks when a browser automation/validator is available, and verify Formspree recipient delivery from the owner account.
-6. Resolve the current `index.html` write lock, update and test the preview metadata, then review and push a dedicated correction commit. Do not merge or deploy without explicit approval and verified Pages settings.
+5. Run fresh desktop and mobile browser QA, including navigation, project links, contact form, responsive behavior, images, console errors, and accessibility.
+6. Confirm Formspree recipient settings and inbox delivery from the owner account. Provider acceptance alone does not establish delivery.
+7. Review and merge PR #1 only after the pending QA is complete and the owner approves. GitHub Pages publishes from `main` / root; do not merge or deploy without approval.

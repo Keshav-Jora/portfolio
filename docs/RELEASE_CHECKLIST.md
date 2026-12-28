@@ -5,20 +5,21 @@
 - Repository: `Keshav-Jora/portfolio`
 - Branch: `release/portfolio-final-cleanup`
 - `main` base at last local comparison: `719df192392a9ec8ed370b8034df9900b4fc7a66`
-- Last successfully pushed release commit at the start of this follow-up: `cf8cee8`
-- Follow-up documentation/screenshot commit pushed: `af322b7`
+- Preview metadata correction pushed: `adeb742dc6877b648471e2fbd1a8c28123e669e3`
+- Pull request: #1, targeting `main` (open; not merged)
+- GitHub Pages source: verified as `main` / repository root
 - Remote origin: `https://github.com/Keshav-Jora/portfolio.git`
 - The release branch exists on `origin` and tracks `origin/release/portfolio-final-cleanup`.
 - The worktree already contained modifications, deletions and untracked assets/reports before this audit. `assets/keshav-photo.zip` remains present and untouched. Nothing is staged.
-- The release branch push succeeded. No merge, Pages setting change or deployment was performed.
+- The release branch is current with `origin` after `adeb742`. No merge or deployment was performed.
 
 ## Remaining release checks
 
 - [x] Inspect `git status --short --branch`, latest commit, and untracked file inventory; pre-existing untracked files remain preserved.
-- [ ] Confirm the existing `assets/keshav-photo.zip` and other pre-existing user files remain intact.
+- [x] Confirm the existing `assets/keshav-photo.zip` and other pre-existing user files remain preserved; no unrelated files were staged.
 - [ ] Review every README and audit claim against its repository source; current cross-repository review remains incomplete.
-- [ ] Run `node --check script.js` and `git diff --check`.
-- [ ] Run fresh browser checks. Headless Chrome and Edge currently exit when their GPU processes fail before capture. Existing desktop and mobile hero screenshots are available but are not fresh full-site QA.
+- [x] `node --check script.js` passed in prior release checks. Run `git diff --check` for this documentation follow-up.
+- [ ] Run fresh desktop and mobile browser checks. Headless Chrome and Edge previously exited when their GPU processes failed before capture. Existing screenshots are not fresh full-site QA.
 - [ ] Check the contact form's fields, invalid input, duplicate-submit state and failure handling. A successful provider response is not proof of inbox delivery.
 - [ ] Confirm the Formspree recipient in the account dashboard and confirm one test message arrives before claiming end-to-end delivery.
 - [ ] Search the final diff for credentials, private environment files and accidental generated outputs.
@@ -27,11 +28,12 @@
 
 ## GitHub Pages release steps (only after explicit release approval)
 
-1. Resolve the `index.html` write lock, update preview metadata to the existing current hero screenshot, and run available checks.
-2. Commit and push only the preview metadata correction on `release/portfolio-final-cleanup`.
-3. Inspect repository Settings > Pages. The setting is currently unknown; no `.github/workflows` directory exists and the settings/API pages were inaccessible from this workspace.
-4. Prepare a pull request from `release/portfolio-final-cleanup` to `main`; do not merge automatically. A PR creation link is available, but no PR has been created.
-5. After explicit approval and verified publishing configuration, merge/deploy and verify the live URL.
+1. Preview metadata correction is complete in `adeb742`: Open Graph and Twitter reference `docs/qa-screenshots/hero-orbital-desktop.png` with PNG type and 1440 by 900 dimensions.
+2. PR #1 from `release/portfolio-final-cleanup` to `main` exists and is awaiting review; do not merge automatically.
+3. GitHub Pages source is verified as `main` / repository root. No `.github/workflows` directory exists.
+4. Complete fresh desktop and mobile browser QA, including navigation, project links, contact form states, responsive layouts, image loading, browser console, and accessibility.
+5. Confirm Formspree inbox delivery from the account before claiming end-to-end form delivery.
+6. Merge PR #1 and verify the live site only after the owner approves. No merge or deployment has been performed.
 
 ## Rollback
 
@@ -41,8 +43,7 @@
 
 ## Current blockers
 
-- Cross-repository and profile source audit could not be completed from this workspace. See `GITHUB_REPOSITORY_AUDIT.md`.
-- Fresh browser screenshots, console inspection and interactive tests are blocked: installed headless Chrome and Edge both exited when their GPU process failed. No standalone HTML validator is installed. Live link availability is not verified.
-- Formspree recipient settings and inbox delivery are not visible without access to the owner's Formspree account.
-- Production Pages settings were not inspectable: GitHub settings/API pages were inaccessible and no authenticated GitHub CLI is installed. The branch has not been deployed.
-- The current `index.html` could not be written because Windows reported `ERROR_USER_MAPPED_FILE` (“user-mapped section open”). Its Open Graph and Twitter image references still point to the older `assets/portfolio-cover.jpg` until the file lock is released.
+- Fresh desktop and mobile browser QA remains pending. Previous headless Chrome and Edge attempts exited when their GPU processes failed before capture, so no fresh console or interaction results are available.
+- Formspree accepted a previous provider request, but recipient configuration and inbox delivery remain unconfirmed. Do not report end-to-end delivery as verified.
+- PR #1 targets `main` and is unmerged. GitHub Pages source is verified as `main` / repository root. No merge or deployment has occurred.
+- The prior Windows `ERROR_USER_MAPPED_FILE` issue is resolved: `adeb742` updated Open Graph and Twitter preview references to the current hero screenshot.
