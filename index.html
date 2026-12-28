@@ -1,39 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Primary SEO -->
-    <title>Keshav Jora | Software Engineering Portfolio</title>
+    <title>Keshav Jora | Software, AI & Connected Systems</title>
+    <link rel="canonical" href="https://keshav-jora.github.io/portfolio/" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
     <meta
         name="description"
-        content="Software engineering portfolio of Keshav Jora featuring AI-powered applications, web development projects, embedded systems, hackathons, and technical work."
-    />
-
-    <meta
-        name="keywords"
-        content="Keshav Jora, Software Engineer, Portfolio, React, JavaScript, Python, AI, Web Developer, Arduino, Computer Science Student"
+        content="Keshav Jora is a B.Tech Computer Science and Engineering student at ICFAI University Jaipur, building web software, applied AI projects, and connected systems."
     />
 
     <meta name="author" content="Keshav Jora" />
-    <meta name="theme-color" content="#5B5FF8" />
+    <meta name="theme-color" content="#EAF5F2" />
 
     <!-- Open Graph -->
     <meta
         property="og:title"
-        content="Keshav Jora | Software Engineering Portfolio"
+        content="Keshav Jora | Software, AI & Connected Systems"
     />
 
     <meta
         property="og:description"
-        content="Explore my software engineering portfolio featuring AI projects, web applications, hackathons, embedded systems, and technical work."
+        content="Web engineering, applied AI, embedded systems, and interactive software projects by Keshav Jora."
     />
 
     <meta
         property="og:image"
-        content="https://keshav-jora.github.io/portfolio/assets/portfolio-cover-v2.png?v=2"
+        content="https://keshav-jora.github.io/portfolio/docs/qa-screenshots/hero-orbital-desktop.png"
     />
 
     <meta
@@ -42,6 +39,10 @@
     />
 
     <meta property="og:type" content="website" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content="Keshav Jora portfolio desktop hero preview" />
+    <meta property="og:image:width" content="1440" />
+    <meta property="og:image:height" content="900" />
     <meta property="og:site_name" content="Keshav Jora Portfolio" />
     <meta property="og:locale" content="en_US" />
 
@@ -50,347 +51,283 @@
 
     <meta
         name="twitter:title"
-        content="Keshav Jora | Software Engineering Portfolio"
+        content="Keshav Jora | Software, AI & Connected Systems"
     />
 
     <meta
         name="twitter:description"
-        content="Explore my software engineering portfolio featuring AI projects, web applications, hackathons, embedded systems, and technical work."
+        content="Web engineering, applied AI, embedded systems, and interactive software projects by Keshav Jora."
     />
 
     <meta
         name="twitter:image"
-        content="https://keshav-jora.github.io/portfolio/assets/portfolio-cover-v2.png?v=2"
+        content="https://keshav-jora.github.io/portfolio/docs/qa-screenshots/hero-orbital-desktop.png"
     />
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet"
-    />
+    <meta name="twitter:image:alt" content="Keshav Jora portfolio desktop hero preview" />
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css" />
+    <!-- Bump this version whenever the design system changes so local and hosted browsers do not retain stale section styles. -->
+    <link rel="stylesheet" href="style.css?v=portfolio-content-20261229-urgent-1" />
+  <link rel="stylesheet" href="refinements.css?v=systems-atlas-content-20261229-urgent-1" />
 </head>
 <body>
 
-<!-- ══════════════════ NAVBAR ══════════════════ -->
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="scroll-progress" id="scroll-progress" aria-hidden="true"><span></span></div>
+<div class="door-intro" id="door-intro" hidden>
+  <span class="door-panel door-panel-left" aria-hidden="true"></span>
+  <span class="door-panel door-panel-right" aria-hidden="true"></span>
+  <span class="door-mark" aria-hidden="true">KJ / SYSTEMS ATLAS</span>
+  <button class="door-skip" type="button">Skip intro</button>
+</div>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• NAVBAR â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <header class="top-nav" id="navbar">
   <div class="nav-inner">
     <a class="brand" href="#home">
-      <img class="brand-photo" src="assets/keshav-photo.png" alt="Keshav Jora"/>
+      <picture><source srcset="assets/keshav-photo-96.webp" type="image/webp"/><img class="brand-photo" src="assets/keshav-photo.png" width="34" height="34" alt="" fetchpriority="high" /></picture>
       <span>Keshav Jora</span>
     </a>
-    <nav class="nav-links" aria-label="Primary">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="primary-navigation" aria-label="Primary navigation">
       <a href="#home"     data-section="home">Home</a>
       <a href="#about"    data-section="about">About</a>
       <a href="#skills"   data-section="skills">Skills</a>
-      <a href="#careeros" data-section="careeros">CareerOS</a>
-      <a href="#projects" data-section="projects">Projects</a>
-      <a href="#certs"    data-section="certs">Certs</a>
+      <a href="#projects" data-section="projects">Work</a>
+      <a href="#architecture" data-section="architecture">Behind projects</a>
+      <a href="#experience" data-section="experience">Journey</a>
+      <a href="#certs"    data-section="certs">Learning</a>
       <a href="#contact"  data-section="contact">Contact</a>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme" title="Switch to light theme"><span aria-hidden="true">&#9680;</span><small>Theme</small></button>
     </nav>
   </div>
 </header>
 
-<!-- ══════════════════ HERO ══════════════════ -->
-<section class="hero" id="home">
-  <div class="hero-bg">
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-  </div>
-  <div class="hero-inner">
+<main id="main-content" tabindex="-1">
 
-    <!-- LEFT: identity -->
-    <div class="hero-left">
-      <div class="hero-item" data-delay="0">
-        <div class="status-chip"><span class="status-dot"></span>Open to internships &amp; hackathons</div>
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• HERO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="container hero-layout">
+    <div class="hero-copy">
+      <p class="hero-status"><i aria-hidden="true"></i>Open to internships and hackathons</p>
+      <p class="eyebrow"><span class="eyebrow-rule"></span>SOFTWARE / AI / ENGINEERING</p>
+      <h1 id="hero-title">Keshav<br/><span>Jora<span class="hero-name-period" aria-hidden="true">.</span></span></h1>
+      <p class="hero-role"><span>Software development.</span> <span>Applied AI. Connected systems.</span></p>
+      <p class="hero-desc"><span>B.Tech Computer Science and Engineering student.</span> <span>I build web and AI projects, experiment with connected systems, and learn by making ideas work.</span></p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore my work <span aria-hidden="true">&#8595;</span></a>
+        <a href="Keshav_Jora_SaaS_Internship_Resume.pdf" download="Keshav-Jora-Resume.pdf" class="text-link">Download resume <span aria-hidden="true">&#8595;</span></a>
       </div>
-      <div class="hero-item" data-delay="120">
-        <div class="hero-photo-wrap">
-          <img class="hero-photo" src="assets/keshav-photo.png" alt="Keshav Jora professional photo"/>
-        </div>
-      </div>
-      <div class="hero-item" data-delay="240">
-        <h1>Keshav Jora</h1>
-      </div>
-      <div class="hero-item" data-delay="350">
-        <h2>B.Tech CSE Student &nbsp;&middot;&nbsp; Frontend Developer &nbsp;&middot;&nbsp; Builder</h2>
-      </div>
-      <div class="hero-item" data-delay="460">
-        <p class="hero-desc">Turning ideas into working software &mdash; from hackathon projects to production-ready web apps. Based in Jaipur, always learning.</p>
-      </div>
-      <div class="hero-item" data-delay="580">
-        <div class="buttons">
-          <a href="#careeros" class="btn btn-primary">See My Work &#8595;</a>
-          <a href="https://www.linkedin.com/in/keshav-j-ab6bb1375" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-          <a href="https://github.com/keshav-jora" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-        </div>
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/in/keshav-j-ab6bb1375/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">&#8599;</span></a>
+        <a href="https://github.com/Keshav-Jora" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">&#8599;</span></a>
       </div>
     </div>
+    <div class="hero-visual hero-personal">
+      <div class="hero-sculpture-stage" aria-label="Orbital glass sculpture visual">
+        <img class="hero-sculpture" src="assets/hero-idea-sculpture.webp" width="1752" height="897" alt="A polished metal core encircled by translucent orbital glass ribbons" fetchpriority="high" decoding="async" />
+      </div>
+      <div class="hero-portrait">
+        <img src="assets/keshav-photo-hero.webp" width="720" height="720" alt="Portrait of Keshav Jora" fetchpriority="high" decoding="async" />
+      </div>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#projects"><span>SCROLL TO EXPLORE</span><i aria-hidden="true">&#8595;</i><small class="hero-location-note">JAIPUR, INDIA</small></a>
+</section>
 
-    <!-- RIGHT: product preview -->
-    <div class="hero-right hero-item" data-delay="300">
-      <div style="width:100%">
-        <div class="hero-browser">
-          <div class="browser-bar">
-            <div class="browser-dot"></div>
-            <div class="browser-dot"></div>
-            <div class="browser-dot"></div>
-            <div class="hero-browser browser-url">career-os-lite.vercel.app</div>
+
+
+<section id="about" class="about-profile-section" aria-labelledby="about-title">
+  <div class="container about-profile-layout">
+    <div>
+      <p class="eyebrow"><span class="eyebrow-rule"></span>ABOUT / ENGINEERING STUDENT</p>
+      <h2 id="about-title" class="section-title">About <span>Keshav.</span></h2>
+    </div>
+    <div class="about-profile-copy">
+      <p>I'm a CSE student at ICFAI University Jaipur who likes taking a clear problem through to a working tool. My projects move between hardware, AI-assisted workflows, and the software that brings them together.</p>
+      <p>That has meant connecting Arduino readings to a Python desktop dashboard, shaping a claim-evidence review pipeline, and building a React career workspace and a Three.js celebration.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FIELD NOTES / SELECTED PROJECTS -->
+<section id="projects" class="work-section" aria-labelledby="projects-title">
+  <div class="container">
+    <div class="section-heading">
+      <div><p class="eyebrow"><span class="eyebrow-rule"></span>FIELD NOTES / 02</p><h2 id="projects-title" class="section-title">Selected <span>work.</span></h2></div>
+      <p class="section-intro">A project index across embedded systems, product engineering, applied AI, interactive web and hackathon work. Each entry shows what it does, how it works, and the technologies behind it.</p>
+    </div>
+    <div class="project-toolbar" role="group" aria-label="Filter projects">
+      <span class="toolbar-label">FILTER /</span><div class="project-filters">
+        <button type="button" class="filter-button is-active" data-project-filter="all" aria-pressed="true">All work</button>
+        <button type="button" class="filter-button" data-project-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="filter-button" data-project-filter="ai" aria-pressed="false">AI</button>
+        <button type="button" class="filter-button" data-project-filter="embedded" aria-pressed="false">Embedded</button>
+        <button type="button" class="filter-button" data-project-filter="interactive" aria-pressed="false">Interactive</button>
+      </div><span class="toolbar-note">7 PROJECTS</span>
+    </div>
+    <div class="project-carousel-wrap reveal">
+      <div class="project-carousel-heading"><span class="toolbar-label">Browse projects</span><div class="carousel-controls" role="group" aria-label="Featured project carousel controls"><button type="button" class="carousel-step" data-carousel-step="-1" aria-label="Previous project">&#8592;</button><button type="button" class="carousel-step" data-carousel-step="1" aria-label="Next project">&#8594;</button></div></div>
+      <div class="project-rail" id="project-rail" role="region" aria-label="Seven featured engineering projects. Swipe, drag, or use arrow keys to browse." tabindex="0"></div>
+      <p class="carousel-status" id="carousel-status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section id="architecture" class="architecture-section" aria-labelledby="architecture-title">
+  <div class="container">
+    <div class="section-heading architecture-heading">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-rule"></span>ENGINEERING NOTES / 01</p>
+        <h2 id="architecture-title" class="section-title">Behind the <span>projects.</span></h2>
+      </div>
+      <p class="section-intro">Explore the components and data paths behind the projects. Select a component to see its inputs, outputs, tools, and design choice.</p>
+    </div>
+    <div class="architecture-shell">
+      <div class="architecture-toolbar">
+        <span class="toolbar-label">PROJECT /</span>
+        <div class="architecture-tabs" role="group" aria-label="Choose project architecture"></div>
+      </div>
+      <div class="architecture-content">
+        <div class="architecture-map-wrap">
+          <p class="map-caption" id="architecture-map-caption">CAREEROS LITE / INFORMATION FLOW</p>
+          <div class="architecture-map" id="architecture-map" role="group" aria-label="CareerOS Lite architecture components">
+            <svg class="architecture-lines" viewBox="0 0 720 330" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M94 165H246M254 165H406M414 165H568" />
+              <path d="M254 165V275H568V165" />
+            </svg>
+            <div class="architecture-nodes" id="architecture-nodes"></div>
           </div>
-          <div class="browser-screen">
-            <img src="assets/dashboard.png" alt="CareerOS Lite dashboard"/>
-          </div>
+          <p class="mobile-map-note">Select components from the diagram or the component list below.</p>
         </div>
-        <div class="hero-badges">
-          <span class="hero-badge">&#128202; Dashboard</span>
-          <span class="hero-badge">&#127942; Cert Vault</span>
-          <span class="hero-badge">&#128200; Analytics</span>
-          <span class="hero-badge">&#128221; Notes Hub</span>
-        </div>
+        <aside class="architecture-detail" aria-live="polite" aria-atomic="true">
+          <div class="detail-topline"><span class="eyebrow">SELECTED COMPONENT</span></div>
+          <h3 id="architecture-component-title">Interface</h3>
+          <p class="architecture-summary" id="architecture-summary"></p>
+          <dl class="architecture-facts">
+            <div><dt>INPUT</dt><dd id="architecture-input"></dd></div>
+            <div><dt>OUTPUT</dt><dd id="architecture-output"></dd></div>
+            <div><dt>TECHNOLOGY</dt><dd id="architecture-technology"></dd></div>
+            <div><dt>DESIGN CHOICE</dt><dd id="architecture-decision"></dd></div>
+          </dl>
+        </aside>
       </div>
+      <div class="architecture-component-list" id="architecture-component-list" role="group" aria-label="Architecture components"></div>
     </div>
 
   </div>
 </section>
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• ABOUT â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 
-<!-- ══════════════════ ABOUT ══════════════════ -->
-<section id="about">
+
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• SKILLS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="skills" class="skills-section" aria-labelledby="skills-title">
   <div class="container">
-    <h2 class="section-title reveal">About <span>Me</span></h2>
-    <div class="about-grid" id="about-grid"></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>TOOLKIT / 02</p><h2 id="skills-title" class="section-title">Technical <span>toolkit.</span></h2></div><p class="section-intro">Tools I have used while building projects, with current learning areas called out separately.</p></div>
+    <div class="skills-layout"><div class="skills-grid" id="skills-grid"></div><aside class="skills-learning" id="skills-learning" aria-labelledby="skills-learning-title"></aside></div>
   </div>
 </section>
 
-<!-- ══════════════════ SKILLS ══════════════════ -->
-<section id="skills">
-  <div class="container">
-    <h2 class="section-title reveal">My <span>Skills</span></h2>
-    <div class="skills-grid" id="skills-grid"></div>
-  </div>
-</section>
-
-<!-- ══════════════════ CAREEROS — FLAGSHIP ══════════════════ -->
-<section id="careeros">
-  <div class="container">
-
-    <!-- Header -->
-    <div class="co-header reveal">
-      <div class="co-title-block">
-        <div class="co-eyebrow">&#127775; Flagship Project</div>
-        <div class="co-title">CareerOS Lite</div>
-        <div class="co-subtitle">A productivity dashboard for students to manage internships, certifications, coding progress, milestones, and notes &mdash; all in one place.</div>
-      </div>
-      <div class="co-actions">
-        <a href="https://career-os-lite.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Demo &#8594;</a>
-        <a href="https://github.com/Keshav-Jora/CareerOS-Lite" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-      </div>
-    </div>
-
-    <!-- Screenshot gallery -->
-    <div class="gallery-wrap reveal">
-      <div class="gallery-main">
-        <div class="browser-bar">
-          <div class="browser-dot"></div>
-          <div class="browser-dot"></div>
-          <div class="browser-dot"></div>
-          <div class="browser-url" id="gallery-url">career-os-lite.vercel.app &mdash; Opportunity Ledger</div>
-        </div>
-        <div class="browser-screen">
-          <img id="gallery-active-img" src="assets/dashboard.png" alt="CareerOS Lite screenshot"/>
-        </div>
-      </div>
-      <!-- Thumbnail row — same image, labeled as different views (only one real screenshot provided) -->
-      <div class="gallery-thumbs">
-        <div class="gallery-thumb active" data-label="Opportunities" onclick="switchScreen(this,'Opportunity Ledger','assets/opportunities.png')">
-          <img src="assets/opportunities.png" alt="Opportunities view"/>
-          <div class="gallery-label">Opportunities</div>
-        </div>
-        <div class="gallery-thumb" data-label="Dashboard" onclick="switchScreen(this,'Dashboard Overview','assets/dashboard.png')">
-          <img src="assets/dashboard.png" alt="Dashboard view"/>
-          <div class="gallery-label">Dashboard</div>
-        </div>
-        <div class="gallery-thumb" data-label="Progress" onclick="switchScreen(this,'Progress &amp; Analytics','assets/progress.png')">
-          <img src="assets/progress.png" alt="Progress view"/>
-          <div class="gallery-label">Progress</div>
-        </div>
-        <div class="gallery-thumb" data-label="Certificates" onclick="switchScreen(this,'Certificate Vault','assets/certificates.png')">
-          <img src="assets/certificates.png" alt="Certificates view"/>
-          <div class="gallery-label">Certificates</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Tech stack -->
-    <div class="reveal" style="margin-bottom:28px;">
-      <p style="font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:0.6px;margin-bottom:10px;">Tech Stack</p>
-      <div class="tech-stack">
-        <span class="tech">React 18</span>
-        <span class="tech">JavaScript</span>
-        <span class="tech">Recharts</span>
-        <span class="tech">Lucide React</span>
-        <span class="tech">LocalStorage</span>
-        <span class="tech">CSS</span>
-      </div>
-    </div>
-
-    <!-- Feature cards -->
-    <div class="co-features" id="co-features"></div>
-
-    <!-- Detail panels: challenges, learnings, roadmap -->
-    <div class="co-detail-grid reveal">
-      <div class="co-detail-panel">
-        <h4>&#129488; Development Challenges</h4>
-        <ul>
-          <li>Designing a scalable LocalStorage data model without a backend</li>
-          <li>Building a rule-based opportunity assistant with pure JS logic</li>
-          <li>Keeping the bundle small while using Recharts and Framer Motion</li>
-          <li>Making the XP &amp; streak system feel rewarding, not gamified for its own sake</li>
-        </ul>
-      </div>
-      <div class="co-detail-panel">
-        <h4>&#128161; Key Learnings</h4>
-        <ul>
-          <li>Designing a LocalStorage data model that works like a lightweight database</li>
-          <li>Recharts composition model for building chart layouts</li>
-          <li>Component architecture that separates UI, logic, and storage concerns</li>
-          <li>Writing professional README documentation for an open-source project</li>
-        </ul>
-      </div>
-      <div class="co-detail-panel">
-        <h4>&#128640; Future Roadmap</h4>
-        <ul>
-          <li>Cloud sync via Supabase for cross-device access</li>
-          <li>AI-powered opportunity matching from pasted job descriptions</li>
-          <li>Resume version management and tailoring suggestions</li>
-          <li>Shareable public career profile page</li>
-        </ul>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ══════════════════ OTHER PROJECTS ══════════════════ -->
-<section id="projects">
-  <div class="container">
-    <h2 class="section-title reveal">Other <span>Projects</span></h2>
-    <div class="projects-grid">
-      <div class="card project-card featured-project reveal">
-        <span class="project-badge">&#127942; Greenovation 3.0 Hackathon</span>
-        <h3>Smart Waste Impact Analyzer</h3>
-        <p class="project-subtitle">EcoCalc &mdash; React sustainability web app</p>
-        <p>Built a frontend app for waste impact analysis using lifecycle emission factors. Tabbed navigation, animated UI, waste logging, smart scanner autofill, green score tracking, and sustainability reports &mdash; presented at Greenovation 3.0.</p>
-        <div class="feature-list">
-          <div class="feature-item"><strong>Impact Calculator</strong>Carbon estimates from waste type &amp; quantity</div>
-          <div class="feature-item"><strong>Waste Log</strong>LocalStorage-persisted entry history</div>
-          <div class="feature-item"><strong>Smart Scanner</strong>Autofill calculator from scanned inputs</div>
-          <div class="feature-item"><strong>Scrap Dealers</strong>Nearby recycling &amp; scrap options</div>
-          <div class="feature-item"><strong>Report Card</strong>Visual summary of your waste impact</div>
-          <div class="feature-item"><strong>City Compare</strong>Your stats vs city averages</div>
-          <div class="feature-item"><strong>Green Score</strong>Sustainability progress tracking</div>
-          <div class="feature-item"><strong>Compost Guide</strong>Step-by-step home composting help</div>
-        </div>
-        <div class="tech-stack">
-          <span class="tech">HTML</span><span class="tech">CSS</span><span class="tech">JavaScript</span><span class="tech">Python</span><span class="tech">localStorage</span>
-        </div>
-        <div class="buttons" style="justify-content:flex-start;margin-top:4px;">
-          <a href="https://github.com/keshav-jora" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub &#8594;</a>
-        </div>
-      </div>
-      <div class="card project-card reveal">
-        <h3>Student Resume Building</h3>
-        <p>Designed clean, ATS-friendly resumes for fellow students using Canva and modern resume structure principles. Focused on professional presentation and visual hierarchy.</p>
-        <div class="tech-stack">
-          <span class="tech">Canva</span><span class="tech">Resume Design</span><span class="tech">Creative Work</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════ CERTIFICATIONS ══════════════════ -->
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• CERTIFICATIONS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="certs">
   <div class="container">
-    <h2 class="section-title reveal">Certifications &amp; <span>Learning</span></h2>
-    <div class="certs-grid" id="certs-grid"></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>STUDY / 03</p><h2 class="section-title">Learning and <span>credentials.</span></h2></div><p class="section-intro">A record of structured study, challenge programmes, and independent practice.</p></div>
+    <div class="certs-layout"><div class="certs-grid" id="certs-grid" hidden></div><article class="credential-summary" aria-label="NPTEL, The Joy of Computing using Python, Elite, 91 percent, 2026"><div class="credential-source"><span>NPTEL</span><span>ELITE · 2026</span></div><h3>The Joy of Computing using Python</h3><div class="credential-result"><strong>91%</strong><span>Final score</span></div></article></div>
+    <div class="learning-log"><p class="learning-log-title">Additional learning</p><ul id="learning-entry-list"></ul></div>
   </div>
 </section>
 
-<!-- ══════════════════ EXPERIENCE ══════════════════ -->
-<section>
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• EXPERIENCE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="experience">
   <div class="container">
-    <h2 class="section-title reveal">Experience &amp; <span>Activities</span></h2>
-    <div class="timeline" id="timeline"></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>FIELD LOG / 04</p><h2 class="section-title">Work and <span>experience.</span></h2></div><p class="section-intro">Internships, hackathon work, and project leadership across software, AI, and connected systems.</p></div>
+    <div class="timeline-toolbar" role="group" aria-label="Filter experience timeline"><button type="button" data-timeline-filter="all" aria-pressed="true">All</button><button type="button" data-timeline-filter="professional" aria-pressed="false">Internships</button><button type="button" data-timeline-filter="hackathon" aria-pressed="false">Hackathons</button><button type="button" data-timeline-filter="project" aria-pressed="false">Projects</button><span id="timeline-status" class="sr-only" aria-live="polite"></span></div><div class="timeline" id="timeline" style="--timeline-progress:0"></div>
   </div>
 </section>
 
-<!-- ══════════════════ EDUCATION ══════════════════ -->
-<section>
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• EDUCATION â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="education">
   <div class="container">
-    <h2 class="section-title reveal">Education</h2>
-    <div class="card reveal" style="max-width:600px;margin:auto;">
-      <h3>B.Tech in Computer Science &amp; Engineering</h3>
-      <p style="color:var(--text-muted);margin-top:8px;font-size:15px;">ICFAI University, Jaipur &nbsp;&middot;&nbsp; 2025&ndash;2029</p>
-      <p style="color:var(--accent);font-weight:700;font-size:20px;margin-top:10px;">CGPA: 8.9 / 10</p>
+    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>EDUCATION / 05</p><h2 class="section-title">Academic <span>journey.</span></h2></div></div>
+    <div class="education-record">
+      <aside class="education-program"><img class="education-campus-photo" src="assets/icfai-jaipur-campus.webp" width="2084" height="1251" alt="Official ICFAI University Jaipur campus entrance, university name sign, building and landscaped grounds" loading="lazy" decoding="async"><p class="education-period">2025 - 2029</p><h3>B.Tech in Computer Science &amp; Engineering</h3><p>ICFAI University, Jaipur</p><span class="education-domain">COMPUTER SCIENCE / ENGINEERING</span></aside>
+      <div class="academic-track"><div class="academic-track-head"><span>ACADEMIC RECORD</span><span>01 - 05 / MILESTONES</span></div><ol class="academic-timeline" id="academic-timeline" aria-label="Academic milestones">
+        <li class="academic-milestone academic-school" data-step="01"><span class="academic-step" aria-hidden="true">01</span><div><p>SECONDARY EDUCATION</p><h3>Class 10</h3><strong>93%</strong></div></li>
+        <li class="academic-milestone academic-school" data-step="02"><span class="academic-step" aria-hidden="true">02</span><div><p>SENIOR SECONDARY</p><h3>Class 12</h3><strong>79%</strong></div></li>
+        <li class="academic-milestone academic-semester" data-step="03"><span class="academic-step" aria-hidden="true">03</span><div><p>SEMESTER 01</p><h3>First semester</h3><strong>9.08 <small>SGPA</small></strong></div></li>
+        <li class="academic-milestone academic-semester" data-step="04"><span class="academic-step" aria-hidden="true">04</span><div><p>SEMESTER 02</p><h3>Second semester</h3><strong>8.73 <small>SGPA</small></strong></div></li>
+        <li class="academic-milestone academic-current" data-step="05"><span class="academic-step" aria-hidden="true">05</span><div><p>FIRST YEAR / CUMULATIVE</p><h3>Current CGPA</h3><strong>8.91 <small>/ 10</small></strong></div></li>
+      </ol></div>
     </div>
   </div>
 </section>
 
-<!-- ══════════════════ CONTACT ══════════════════ -->
-<section id="contact">
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• CONTACT â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section id="contact" class="contact-section">
   <div class="container">
-    <h2 class="section-title reveal">Let's <span>Connect</span></h2>
+    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>CONTACT / 06</p><h2 class="section-title">Let's <span>talk.</span></h2></div><p class="section-intro">For project conversations, opportunities, or thoughtful feedback.</p></div>
     <div class="contact-layout reveal">
 
       <!-- Link cards -->
-      <div class="contact-links" id="contact-links"></div>
+      <div class="contact-side"><div class="contact-invitation"><h3>Good work starts with a <span>conversation.</span></h3><p>For project discussions, internship opportunities, or thoughtful feedback.</p><small>Jaipur, India  |  Open to remote collaboration</small></div><div class="contact-links" id="contact-links"></div></div>
 
       <!-- Contact form -->
       <div class="contact-form-wrap">
         <h3>Send a message</h3>
-        <p class="form-sub">I'll reply via email within a day or two.</p>
-        <div class="form-group">
-          <label for="cf-name">Your name</label>
-          <input type="text" id="cf-name" placeholder="e.g. Priya Sharma" autocomplete="name"/>
-        </div>
-        <div class="form-group">
-          <label for="cf-email">Your email</label>
-          <input type="email" id="cf-email" placeholder="you@example.com" autocomplete="email"/>
-        </div>
-        <div class="form-group">
-          <label for="cf-msg">Message</label>
-          <textarea id="cf-msg" placeholder="What would you like to say?"></textarea>
-        </div>
-        <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="handleFormSubmit()">Send Message &#8594;</button>
-        <p class="form-note">This opens your email client with the message pre-filled.</p>
-        <div class="form-success" id="form-success">&#10003; Message ready &mdash; your email client will open now.</div>
+
+        <form id="contact-form" action="https://formspree.io/f/xrpkjevp" method="POST" novalidate>
+          <div class="form-group">
+            <label for="cf-name">Your name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Your name" autocomplete="name" minlength="2" maxlength="100" aria-describedby="cf-name-error" required />
+            <p class="field-error" id="cf-name-error" hidden></p>
+          </div>
+          <div class="form-group">
+            <label for="cf-email">Your email</label>
+            <input type="email" id="cf-email" name="email" placeholder="you@example.com" autocomplete="email" maxlength="254" aria-describedby="cf-email-error" required />
+            <p class="field-error" id="cf-email-error" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label for="cf-msg">Message</label>
+            <textarea id="cf-msg" name="message" rows="5" placeholder="Share a little context..." minlength="10" maxlength="5000" aria-describedby="cf-msg-error" required></textarea>
+            <p class="field-error" id="cf-msg-error" hidden></p>
+          </div>
+          <div class="form-honeypot" aria-hidden="true"><label for="cf-company">Leave this field empty</label><input id="cf-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+          <button class="btn btn-primary form-submit" type="submit"><span class="form-submit-label">Send message</span><span class="form-submit-arrow" aria-hidden="true">&#8594;</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+        </form>
+        <p class="form-note">For a direct conversation, email <a href="mailto:kesujora01@gmail.com">kesujora01@gmail.com</a>.</p>
+        <div class="contact-copy-row"><button class="copy-email-button" id="copy-email" type="button" data-copy-email="kesujora01@gmail.com">Copy email address</button><span id="copy-email-status" aria-live="polite"></span></div>
+
       </div>
 
     </div>
   </div>
 </section>
 
+</main>
+
 <footer>
-  Built with HTML, CSS &amp; JS &nbsp;&middot;&nbsp; <span>Portfolio V2</span> &nbsp;&middot;&nbsp; &copy; 2026 Keshav Jora
+  <span class="footer-signature"><i aria-hidden="true"></i><strong>Keshav Jora</strong><small>B.Tech CSE · Jaipur, India</small></span>
+  <nav aria-label="Footer navigation"><a href="#projects">Work</a><a href="#architecture">Behind projects</a><a href="#contact">Contact</a></nav>
+  <small>Copyright <span id="current-year">2026</span> Keshav Jora / Built with HTML, CSS &amp; JavaScript</small>
+  <a href="#home">Back to top <span aria-hidden="true">&#8593;</span></a>
 </footer>
 
-<!-- ══════════════════════════════════════════════════════
-     DATA LAYER — Edit this to add/update anything
-══════════════════════════════════════════════════════ -->
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+     DATA LAYER - Edit this to add/update anything
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 
-<!-- ══════════════════════════════════════════════════════
-     RENDER ENGINE — builds all dynamic sections from DATA
-══════════════════════════════════════════════════════ -->
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+     RENDER ENGINE - builds all dynamic sections from DATA
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 
-<!-- ══════════════════════════════════════════════════════
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      INTERACTIONS
-══════════════════════════════════════════════════════ -->
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 
-  <script src="script.js"></script>
+  <script src="script.js?v=portfolio-content-20261229-urgent-1" defer></script>
 </body>
 </html>
