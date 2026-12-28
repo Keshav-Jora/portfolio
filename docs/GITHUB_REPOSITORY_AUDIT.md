@@ -3,7 +3,8 @@
 **Audit date:** 2026-12-28
 **Portfolio repository:** `Keshav-Jora/portfolio`
 **Work branch:** `release/portfolio-final-cleanup`
-**Base / current HEAD:** `719df192392a9ec8ed370b8034df9900b4fc7a66`
+**Base:** `719df192392a9ec8ed370b8034df9900b4fc7a66`
+**Last successfully pushed release commit at start of this follow-up:** `cf8cee8` (branch tracks `origin/release/portfolio-final-cleanup`)
 
 ## Scope and evidence limits
 
@@ -34,8 +35,11 @@ Accordingly, this is a complete local portfolio audit and a partial public-docum
 - The page loads `style.css`, `refinements.css`, and `script.js`. `scene.js` is present but is not referenced by `index.html`; its expected `.hardware-lab` section is absent, so it is not an active page feature. It has been preserved as existing user work.
 - Project details and architecture content are rendered from `DATA` in `script.js`. The reviewed entries include seven projects; some entries are team work, concepts, or explicitly labelled illustrations rather than independently deployed applications.
 - The contact form posts `name`, `email`, and `message` to `https://formspree.io/f/xrpkjevp`, validates fields, has a honeypot, pending/success/error states and duplicate-submit protection. A previous local provider request received HTTP 200, which establishes Formspree acceptance only; recipient configuration and inbox delivery cannot be confirmed without the account.
-- The prior `README.md` and `docs/FORM_SETUP.md` still described a mailto-only form and placeholder endpoint. Those descriptions are corrected. Other older untracked QA reports still contain historical mailto-only claims or cite `redesign/electric-editorial`; treat them as dated evidence, not current implementation truth.
-- The existing working tree has a large number of modified and untracked files, and the release branch has no new commit. No changes were staged, committed, pushed, merged, or deployed in this audit.
+- The README and `docs/FORM_SETUP.md` describe the Formspree POST implementation and distinguish provider acceptance from confirmed inbox delivery. Older untracked QA reports still contain historical mailto-only claims or cite `redesign/electric-editorial`; treat them as dated evidence, not current implementation truth.
+- The release branch has been pushed successfully and is tracking its remote. `main` remains at the recorded base; no merge or deployment occurred. Existing unrelated/untracked user files remain preserved locally. The current follow-up preview correction has not been committed or pushed.
+- An existing 1440 x 900 desktop screenshot at `docs/qa-screenshots/hero-orbital-desktop.png` matches the current hero portrait and artwork. A matching mobile hero capture also exists. These are earlier viewport captures, not fresh browser tests of the full site.
+- The README now uses that desktop hero screenshot. `index.html` still points Open Graph and Twitter previews at the older `assets/portfolio-cover.jpg`; its write is blocked because Windows reports `ERROR_USER_MAPPED_FILE` ("user-mapped section open").
+- The repository has no `.github/workflows` directory. GitHub Pages settings and the Pages API were inaccessible from this workspace, so whether Pages publishes from `main` root or another source is unknown.
 
 ## Local checks performed
 
@@ -43,7 +47,7 @@ Accordingly, this is a complete local portfolio audit and a partial public-docum
 - `node --check scene.js`: passed; this only checks syntax, not runtime use.
 - `git diff --check`: passed with Git line-ending notices only.
 - Static `index.html` local path and fragment scan: 31 local references and 16 fragment links checked; no missing path or target was reported.
-- Headless Chrome and Edge were both attempted for fresh responsive captures; their GPU processes crashed before page capture. No browser console/network inspection or interaction automation was therefore possible. No standalone HTML validator is installed. Live URL checks and actual mailbox delivery were not verified. Existing screenshot reports were not treated as fresh verification.
+- Fresh headless Chrome and Edge runs were attempted; both GPU processes crashed before page capture. No browser console/network inspection or interaction automation was possible. No standalone HTML validator is installed. Live URL checks and actual mailbox delivery were not verified. The existing hero screenshots are not evidence of fresh full-site testing.
 
 ## Documentation changes
 
@@ -62,4 +66,4 @@ The profile README, contribution-snake workflow, profile settings, and pins were
 3. Verify CareerOS's advertised server-side AI routing and the claim repository's setup file against source.
 4. Inspect the profile README and existing workflows before preparing contribution-snake changes.
 5. Run fresh browser and HTML checks when a browser automation/validator is available, and verify Formspree recipient delivery from the owner account.
-6. Review the complete final diff before creating a commit or asking for release approval.
+6. Resolve the current `index.html` write lock, update and test the preview metadata, then review and push a dedicated correction commit. Do not merge or deploy without explicit approval and verified Pages settings.

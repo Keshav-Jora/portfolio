@@ -4,7 +4,9 @@ A responsive portfolio for Keshav Jora, a Computer Science and Engineering stude
 
 **Live site:** [keshav-jora.github.io/portfolio](https://keshav-jora.github.io/portfolio/) · **GitHub:** [Keshav-Jora](https://github.com/Keshav-Jora) · **LinkedIn:** [keshav-j-ab6bb1375](https://www.linkedin.com/in/keshav-j-ab6bb1375/) · **Email:** [kesujora01@gmail.com](mailto:kesujora01@gmail.com)
 
-The existing `assets/portfolio-cover.jpg` depicts an older portfolio version, so it is not presented as a preview of the current page. A fresh capture is pending browser access.
+![Current desktop hero screenshot](docs/qa-screenshots/hero-orbital-desktop.png)
+
+This is a genuine 1440 by 900 desktop capture of the current hero composition. It is a viewport screenshot, not a full-page capture.
 
 ## Experience
 
