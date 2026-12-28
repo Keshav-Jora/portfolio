@@ -10,7 +10,7 @@ The existing `assets/portfolio-cover.jpg` depicts an older portfolio version, so
 
 - A light editorial foundation with restrained teal accents and selected dark technical panels.
 - Fine-pointer hero depth on the existing sculpture and genuine portrait, with touch and reduced-motion fallbacks.
-- A technology logo strip backed by local SVG assets and evidence-matched skill groups.
+- Skill groups with local SVG technology marks and project-linked evidence.
 - Seven project entries with expandable implementation, decisions, challenges and limitations.
 - A source-aware architecture explorer with project-specific diagrams and workflows. The page does not run the separate `scene.js` file; that file currently has no reference from the HTML.
 - A CSS architecture sketch for CareerOS Lite; project artwork elsewhere is labelled as illustration or concept.
