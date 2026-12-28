@@ -6,6 +6,7 @@
 - Branch: `release/portfolio-final-cleanup`
 - `main` base at last local comparison: `719df192392a9ec8ed370b8034df9900b4fc7a66`
 - Last successfully pushed release commit at the start of this follow-up: `cf8cee8`
+- Follow-up documentation/screenshot commit pushed: `af322b7`
 - Remote origin: `https://github.com/Keshav-Jora/portfolio.git`
 - The release branch exists on `origin` and tracks `origin/release/portfolio-final-cleanup`.
 - The worktree already contained modifications, deletions and untracked assets/reports before this audit. `assets/keshav-photo.zip` remains present and untouched. Nothing is staged.
@@ -27,7 +28,7 @@
 ## GitHub Pages release steps (only after explicit release approval)
 
 1. Resolve the `index.html` write lock, update preview metadata to the existing current hero screenshot, and run available checks.
-2. Commit and push only that correction on `release/portfolio-final-cleanup`.
+2. Commit and push only the preview metadata correction on `release/portfolio-final-cleanup`.
 3. Inspect repository Settings > Pages. The setting is currently unknown; no `.github/workflows` directory exists and the settings/API pages were inaccessible from this workspace.
 4. Prepare a pull request from `release/portfolio-final-cleanup` to `main`; do not merge automatically. A PR creation link is available, but no PR has been created.
 5. After explicit approval and verified publishing configuration, merge/deploy and verify the live URL.
