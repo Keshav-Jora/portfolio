@@ -74,12 +74,6 @@
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 <div class="scroll-progress" id="scroll-progress" aria-hidden="true"><span></span></div>
-<div class="door-intro" id="door-intro" hidden>
-  <span class="door-panel door-panel-left" aria-hidden="true"></span>
-  <span class="door-panel door-panel-right" aria-hidden="true"></span>
-  <span class="door-mark" aria-hidden="true">KJ / SYSTEMS ATLAS</span>
-  <button class="door-skip" type="button">Skip intro</button>
-</div>
 
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• NAVBAR â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <header class="top-nav" id="navbar">
@@ -159,7 +153,7 @@
       <div><p class="eyebrow"><span class="eyebrow-rule"></span>FIELD NOTES / 02</p><h2 id="projects-title" class="section-title">Selected <span>work.</span></h2></div>
       <p class="section-intro">A project index across embedded systems, product engineering, applied AI, interactive web and hackathon work. Each entry shows what it does, how it works, and the technologies behind it.</p>
     </div>
-    <div class="project-toolbar" role="group" aria-label="Filter projects">
+    <div class="project-toolbar" role="group" aria-label="Filter projects" hidden>
       <span class="toolbar-label">FILTER /</span><div class="project-filters">
         <button type="button" class="filter-button is-active" data-project-filter="all" aria-pressed="true">All work</button>
         <button type="button" class="filter-button" data-project-filter="web" aria-pressed="false">Web</button>
@@ -169,8 +163,37 @@
       </div><span class="toolbar-note">7 PROJECTS</span>
     </div>
     <div class="project-carousel-wrap reveal">
-      <div class="project-carousel-heading"><span class="toolbar-label">Browse projects</span><div class="carousel-controls" role="group" aria-label="Featured project carousel controls"><button type="button" class="carousel-step" data-carousel-step="-1" aria-label="Previous project">&#8592;</button><button type="button" class="carousel-step" data-carousel-step="1" aria-label="Next project">&#8594;</button></div></div>
-      <div class="project-rail" id="project-rail" role="region" aria-label="Seven featured engineering projects. Swipe, drag, or use arrow keys to browse." tabindex="0"></div>
+      <div class="project-carousel-heading"><span class="toolbar-label">Browse projects</span><div class="carousel-controls" role="group" aria-label="Featured project carousel controls" hidden><button type="button" class="carousel-step" data-carousel-step="-1" aria-label="Previous project">&#8592;</button><button type="button" class="carousel-step" data-carousel-step="1" aria-label="Next project">&#8594;</button></div></div>
+      <div class="project-rail" id="project-rail" role="region" aria-label="Seven engineering projects. Swipe, drag, or use arrow keys to browse." tabindex="0">
+        <article class="project-rail-card" data-project-category="web ai" data-project-id="careeros">
+          <div class="project-rail-art project-art-career" aria-hidden="true"><div class="career-rail-diagram"><span><b>React client</b><small>TypeScript</small></span><i></i><span><b>Career modules</b><small>Views + hooks</small></span><i></i><span><b>Services</b><small>Firebase + local</small></span></div><span>Product workspace</span></div>
+          <div class="project-card-body"><span class="project-rail-meta"><span>01 / PRODUCT ENGINEERING</span><span>WEB + AI</span></span><h3>CareerOS Lite</h3><p class="project-rail-summary">A student career workspace for opportunities, goals, tasks, notes, milestones and progress.</p><p class="project-rail-tech">React 19 / TypeScript / Vite / Firebase / Firestore / Motion</p><div class="project-card-actions" aria-label="CareerOS Lite actions"><a href="https://career-os-lite.vercel.app/" target="_blank" rel="noopener noreferrer">View Project</a><a href="https://github.com/Keshav-Jora/CareerOS-Lite" target="_blank" rel="noopener noreferrer">GitHub Repository</a><button type="button" class="project-details-trigger" data-project-details="careeros" aria-haspopup="dialog" hidden>Project Details</button></div></div>
+        </article>
+        <article class="project-rail-card" data-project-category="web" data-project-id="cryptotrace">
+          <div class="project-rail-art project-art-network" aria-hidden="true"><div class="atlas-visual"><i></i><i></i><i></i><i></i><i></i><b></b><b></b><b></b><b></b></div><span>Illustrative transaction graph</span></div>
+          <div class="project-card-body"><span class="project-rail-meta"><span>02 / INVESTIGATION TOOLS</span><span>WEB</span></span><h3>CryptoTrace</h3><p class="project-rail-summary">A blockchain fund-flow investigation tool with bounded tracing, wallet graphs, evidence review and case exports.</p><p class="project-rail-tech">React / Vite / FastAPI / SQLite / transaction providers</p><div class="project-card-actions" aria-label="CryptoTrace actions"><a href="https://crypto-trace-gold.vercel.app/" target="_blank" rel="noopener noreferrer">View Project</a><a href="https://github.com/Keshav-Jora/CRYPTO-TRACE-" target="_blank" rel="noopener noreferrer">GitHub Repository</a><button type="button" class="project-details-trigger" data-project-details="cryptotrace" aria-haspopup="dialog" hidden>Project Details</button></div></div>
+        </article>
+        <article class="project-rail-card" data-project-category="embedded ai" data-project-id="sentinel">
+          <div class="project-rail-art"><img src="assets/sentinelscan-illustration.webp" width="1536" height="1024" alt="Illustrative hardware render of an Arduino Uno, HC-SR04 ultrasonic sensor and servo; it represents the system layout" loading="lazy" decoding="async"><span>Illustrative system render</span></div>
+          <div class="project-card-body"><span class="project-rail-meta"><span>03 / EMBEDDED SYSTEMS</span><span>EMBEDDED + AI</span></span><h3>SentinelScan AI</h3><p class="project-rail-summary">An educational Windows prototype for Arduino range and servo telemetry, with a separate user-controlled webcam inference path.</p><p class="project-rail-tech">Arduino Uno / HC-SR04 / Python / CustomTkinter / OpenCV / ONNX Runtime</p><div class="project-card-actions" aria-label="SentinelScan AI actions"><a href="https://github.com/Keshav-Jora/SentinelScan-AI" target="_blank" rel="noopener noreferrer">GitHub Repository</a><button type="button" class="project-details-trigger" data-project-details="sentinel" aria-haspopup="dialog" hidden>Project Details</button></div></div>
+        </article>
+        <article class="project-rail-card" data-project-category="ai web" data-project-id="damage">
+          <div class="project-rail-art"><img src="assets/claim-review-illustration.webp" width="1536" height="1024" alt="Illustrative vehicle-damage evidence review concept" loading="lazy" decoding="async"><span>Evidence-review concept</span></div>
+          <div class="project-card-body"><span class="project-rail-meta"><span>04 / APPLIED AI</span><span>AI + PYTHON</span></span><h3>AI Damage Claim Verification</h3><p class="project-rail-summary">A Python prototype that compares structured claim details with image-analysis findings for human review.</p><p class="project-rail-tech">Python / Gemini Vision / Pillow / Pandas / rule-based comparison</p><div class="project-card-actions" aria-label="AI Damage Claim Verification actions"><a href="https://github.com/Keshav-Jora/AI-Damage-Claim-Verification-System" target="_blank" rel="noopener noreferrer">GitHub Repository</a><button type="button" class="project-details-trigger" data-project-details="damage" aria-haspopup="dialog" hidden>Project Details</button></div></div>
+        </article>
+        <article class="project-rail-card" data-project-category="interactive web" data-project-id="diwali">
+          <div class="project-rail-art"><img src="assets/diwali-courtyard-illustration.webp" width="1536" height="1024" alt="Illustrative architectural courtyard concept for the interactive Diwali project" loading="lazy" decoding="async"><span>Courtyard concept</span></div>
+          <div class="project-card-body"><span class="project-rail-meta"><span>05 / INTERACTIVE WEB</span><span>WEB + 3D</span></span><h3>The Grand Diwali Celebration</h3><p class="project-rail-summary">A Three.js celebration with a procedural courtyard, fireworks, mini-games and a greeting studio.</p><p class="project-rail-tech">JavaScript / Three.js / WebGL / Canvas / Web Audio API</p><div class="project-card-actions" aria-label="The Grand Diwali Celebration actions"><a href="https://keshav-jora.github.io/diwali-3d-celebration/" target="_blank" rel="noopener noreferrer">View Project</a><a href="https://github.com/Keshav-Jora/diwali-3d-celebration" target="_blank" rel="noopener noreferrer">GitHub Repository</a><button type="button" class="project-details-trigger" data-project-details="diwali" aria-haspopup="dialog" hidden>Project Details</button></div></div>
+        </article>
+        <article class="project-rail-card" data-project-category="embedded" data-project-id="greenovation">
+          <div class="project-rail-art"><img src="assets/greenovation-flow.svg" width="1200" height="800" alt="Illustrated Arduino waste collection and smart-segregation flow with sensor inputs and servo control" loading="lazy" decoding="async"><span>Sensor-to-servo process</span></div>
+          <div class="project-card-body"><span class="project-rail-meta"><span>06 / TEAM PROTOTYPE</span><span>EMBEDDED</span></span><h3>Greenovation 3.0</h3><p class="project-rail-summary">A four-member Arduino project for waste collection and smart segregation, led by Keshav.</p><p class="project-rail-tech">Arduino / ultrasonic / IR / moisture / rain sensors / servo</p><div class="project-card-actions" aria-label="Greenovation 3.0 actions"><button type="button" class="project-details-trigger" data-project-details="greenovation" aria-haspopup="dialog" hidden>Project Details</button></div></div>
+        </article>
+        <article class="project-rail-card" data-project-category="ai" data-project-id="resilience">
+          <div class="project-rail-art project-art-satellite" aria-hidden="true"><div class="atlas-visual"><i></i><i></i><i></i><b></b><b></b></div><span>Satellite-to-road workflow concept</span></div>
+          <div class="project-card-body"><span class="project-rail-meta"><span>07 / DISASTER RESPONSE CHALLENGE</span><span>AI CONCEPT</span></span><h3>ResilienceIQ</h3><p class="project-rail-summary">An ISRO hackathon team concept exploring satellite-image road extraction and response-route planning.</p><p class="project-rail-tech">Satellite imagery / image segmentation / graph-based analysis</p><div class="project-card-actions" aria-label="ResilienceIQ actions"><button type="button" class="project-details-trigger" data-project-details="resilience" aria-haspopup="dialog" hidden>Project Details</button></div></div>
+        </article>
+      </div>
       <p class="carousel-status" id="carousel-status" aria-live="polite"></p>
     </div>
   </div>
@@ -188,7 +211,7 @@
     <div class="architecture-shell">
       <div class="architecture-toolbar">
         <span class="toolbar-label">PROJECT /</span>
-        <div class="architecture-tabs" role="group" aria-label="Choose project architecture"></div>
+        <div class="architecture-tabs" role="group" aria-label="Choose project architecture"><p class="architecture-tabs-fallback">CareerOS Lite / React client → career modules → Firebase and browser storage</p></div>
       </div>
       <div class="architecture-content">
         <div class="architecture-map-wrap">
@@ -198,19 +221,20 @@
               <path d="M94 165H246M254 165H406M414 165H568" />
               <path d="M254 165V275H568V165" />
             </svg>
-            <div class="architecture-nodes" id="architecture-nodes"></div>
+          <div class="architecture-nodes" id="architecture-nodes"></div>
+          <ol class="architecture-fallback" aria-label="CareerOS Lite information flow"><li>React and TypeScript interface</li><li>Career modules for opportunities, goals, tasks and notes</li><li>Service layer for Firebase / Firestore and browser storage</li><li>Configured AI provider integrations</li></ol>
           </div>
           <p class="mobile-map-note">Select components from the diagram or the component list below.</p>
         </div>
         <aside class="architecture-detail" aria-live="polite" aria-atomic="true">
           <div class="detail-topline"><span class="eyebrow">SELECTED COMPONENT</span></div>
           <h3 id="architecture-component-title">Interface</h3>
-          <p class="architecture-summary" id="architecture-summary"></p>
+          <p class="architecture-summary" id="architecture-summary">CareerOS brings student career records and next actions into a single React and TypeScript workspace.</p>
           <dl class="architecture-facts">
-            <div><dt>INPUT</dt><dd id="architecture-input"></dd></div>
-            <div><dt>OUTPUT</dt><dd id="architecture-output"></dd></div>
-            <div><dt>TECHNOLOGY</dt><dd id="architecture-technology"></dd></div>
-            <div><dt>DESIGN CHOICE</dt><dd id="architecture-decision"></dd></div>
+            <div><dt>INPUT</dt><dd id="architecture-input">Opportunities, goals, tasks, notes and user actions.</dd></div>
+            <div><dt>OUTPUT</dt><dd id="architecture-output">Career records, progress views and next actions.</dd></div>
+            <div><dt>TECHNOLOGY</dt><dd id="architecture-technology">React, TypeScript, Firebase / Firestore and browser storage.</dd></div>
+            <div><dt>DESIGN CHOICE</dt><dd id="architecture-decision">Separate focused modules from persistence and provider services.</dd></div>
           </dl>
         </aside>
       </div>
@@ -225,7 +249,7 @@
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• SKILLS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="skills" class="skills-section" aria-labelledby="skills-title">
   <div class="container">
-    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>TOOLKIT / 02</p><h2 id="skills-title" class="section-title">Technical <span>toolkit.</span></h2></div><p class="section-intro">Tools I have used while building projects, with current learning areas called out separately.</p></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>TOOLKIT / 03</p><h2 id="skills-title" class="section-title">Technical <span>toolkit.</span></h2></div><p class="section-intro">Tools I have used while building projects, with current learning areas called out separately.</p></div>
     <div class="skills-layout"><div class="skills-grid" id="skills-grid"></div><aside class="skills-learning" id="skills-learning" aria-labelledby="skills-learning-title"></aside></div>
   </div>
 </section>
@@ -233,7 +257,7 @@
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• CERTIFICATIONS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="certs">
   <div class="container">
-    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>STUDY / 03</p><h2 class="section-title">Learning and <span>credentials.</span></h2></div><p class="section-intro">A record of structured study, challenge programmes, and independent practice.</p></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>STUDY / 04</p><h2 class="section-title">Learning and <span>credentials.</span></h2></div><p class="section-intro">A record of structured study, challenge programmes, and independent practice.</p></div>
     <div class="certs-layout"><div class="certs-grid" id="certs-grid" hidden></div><article class="credential-summary" aria-label="NPTEL, The Joy of Computing using Python, Elite, 91 percent, 2026"><div class="credential-source"><span>NPTEL</span><span>ELITE · 2026</span></div><h3>The Joy of Computing using Python</h3><div class="credential-result"><strong>91%</strong><span>Final score</span></div></article></div>
     <div class="learning-log"><p class="learning-log-title">Additional learning</p><ul id="learning-entry-list"></ul></div>
   </div>
@@ -242,7 +266,7 @@
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• EXPERIENCE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="experience">
   <div class="container">
-    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>FIELD LOG / 04</p><h2 class="section-title">Work and <span>experience.</span></h2></div><p class="section-intro">Internships, hackathon work, and project leadership across software, AI, and connected systems.</p></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>FIELD LOG / 05</p><h2 class="section-title">Work and <span>experience.</span></h2></div><p class="section-intro">Internships, hackathon work, and project leadership across software, AI, and connected systems.</p></div>
     <div class="timeline-toolbar" role="group" aria-label="Filter experience timeline"><button type="button" data-timeline-filter="all" aria-pressed="true">All</button><button type="button" data-timeline-filter="professional" aria-pressed="false">Internships</button><button type="button" data-timeline-filter="hackathon" aria-pressed="false">Hackathons</button><button type="button" data-timeline-filter="project" aria-pressed="false">Projects</button><span id="timeline-status" class="sr-only" aria-live="polite"></span></div><div class="timeline" id="timeline" style="--timeline-progress:0"></div>
   </div>
 </section>
@@ -250,7 +274,7 @@
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• EDUCATION â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="education">
   <div class="container">
-    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>EDUCATION / 05</p><h2 class="section-title">Academic <span>journey.</span></h2></div></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>EDUCATION / 06</p><h2 class="section-title">Academic <span>journey.</span></h2></div></div>
     <div class="education-record">
       <aside class="education-program"><img class="education-campus-photo" src="assets/icfai-jaipur-campus.webp" width="2084" height="1251" alt="Official ICFAI University Jaipur campus entrance, university name sign, building and landscaped grounds" loading="lazy" decoding="async"><p class="education-period">2025 - 2029</p><h3>B.Tech in Computer Science &amp; Engineering</h3><p>ICFAI University, Jaipur</p><span class="education-domain">COMPUTER SCIENCE / ENGINEERING</span></aside>
       <div class="academic-track"><div class="academic-track-head"><span>ACADEMIC RECORD</span><span>01 - 05 / MILESTONES</span></div><ol class="academic-timeline" id="academic-timeline" aria-label="Academic milestones">
@@ -267,7 +291,7 @@
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• CONTACT â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="contact" class="contact-section">
   <div class="container">
-    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>CONTACT / 06</p><h2 class="section-title">Let's <span>talk.</span></h2></div><p class="section-intro">For project conversations, opportunities, or thoughtful feedback.</p></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-rule"></span>CONTACT / 07</p><h2 class="section-title">Let's <span>talk.</span></h2></div><p class="section-intro">For project conversations, opportunities, or thoughtful feedback.</p></div>
     <div class="contact-layout reveal">
 
       <!-- Link cards -->

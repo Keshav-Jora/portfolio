@@ -112,3 +112,33 @@ dialog.project-detail-dialog section.project-detail-field { min-width: 0; margin
 .timeline-entry[data-experience-id="resilience-iq"]:hover,.timeline-entry[data-experience-id="resilience-iq"]:focus,.timeline-entry[data-experience-id="resilience-iq"]:focus-within,.timeline-entry[data-experience-id="resilience-iq"]:active,.timeline-entry[data-experience-id="adobe-hackathon"]:hover,.timeline-entry[data-experience-id="adobe-hackathon"]:focus,.timeline-entry[data-experience-id="adobe-hackathon"]:focus-within,.timeline-entry[data-experience-id="adobe-hackathon"]:active{color:#10201F!important;background:#fff!important;background-image:none!important;border:1px solid #B8CBC6!important;border-top-width:3px!important;box-shadow:0 10px 22px rgba(16,32,31,.09)!important}
 .timeline-entry[data-experience-id="resilience-iq"] .timeline-project-link{color:#0E7168!important;background:rgba(19,168,154,.08)!important;border-color:rgba(19,168,154,.32)!important}
 .timeline-entry[data-experience-id="resilience-iq"] .timeline-project-link:hover,.timeline-entry[data-experience-id="resilience-iq"] .timeline-project-link:focus-visible,.timeline-entry[data-experience-id="resilience-iq"] .timeline-project-link:active{color:#fff!important;background:#0E8F84!important;border-color:#0E8F84!important}
+
+/* Recruiter-first progressive enhancement and mobile academic layout */
+.architecture-tabs-fallback{margin:0;padding:12px 14px;color:var(--muted);background:var(--surface-raised);border:1px solid var(--line);font:12px/1.55 var(--mono)}
+.architecture-fallback{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.architecture-fallback li{min-width:0;padding:12px 14px;color:var(--ink);background:var(--surface-raised);border:1px solid var(--line);font-size:13px;line-height:1.5}
+.project-rail-card{min-width:0}
+.project-card-actions .project-details-trigger[hidden],.project-toolbar[hidden],.carousel-controls[hidden]{display:none!important}
+@media(max-width:620px){
+  #education .education-record{grid-template-columns:minmax(0,1fr);gap:16px}
+  #education .education-program{min-height:0;aspect-ratio:auto;padding:19px 18px 20px;transform:none}
+  #education .education-campus-photo{display:none}
+  #education .education-program::after{display:none}
+  #education .education-program h3{max-width:24ch;margin-top:18px;font-size:clamp(22px,6vw,28px)}
+  #education .education-period{margin-bottom:0}
+  #education .academic-track{min-width:0}
+  #education .academic-track-head{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding-bottom:10px;font-size:10px}
+  #education .academic-timeline{grid-template-columns:minmax(0,1fr);gap:9px;padding:12px 0 0}
+  #education .academic-milestone,#education .academic-current{grid-column:auto;display:grid;grid-template-columns:30px minmax(0,1fr) auto;align-items:center;gap:10px;min-width:0;min-height:100px;padding:14px 13px}
+  #education .academic-milestone::before{top:50%;left:-5px;transform:translateY(-50%)}
+  #education .academic-milestone>div{min-width:0;gap:5px}
+  #education .academic-milestone>div>p{font-size:9px;line-height:1.35;overflow-wrap:anywhere}
+  #education .academic-milestone h3{font-size:clamp(15px,4.2vw,17px);overflow-wrap:anywhere}
+  #education .academic-milestone strong,#education .academic-current strong{grid-column:3;grid-row:1;margin:0;text-align:right;font-size:clamp(23px,6vw,29px);white-space:nowrap}
+  #education .academic-current>div{display:grid;gap:5px}
+  .architecture-fallback{grid-template-columns:minmax(0,1fr)}
+  .project-rail-card{flex-basis:min(84vw,350px)}
+}
+@media(prefers-reduced-motion:reduce){
+  #education .academic-milestone,.project-rail-card,.architecture-fallback li{scroll-behavior:auto;transition:none!important}
+}
