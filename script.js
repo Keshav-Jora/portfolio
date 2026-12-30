@@ -25,7 +25,7 @@ const DATA = {
     {label:"Email",iconAsset:"assets/email-mark.svg",href:"mailto:kesujora01@gmail.com",display:"kesujora01@gmail.com"},
     {label:"GitHub",iconAsset:"assets/tech-logos/github.svg",href:"https://github.com/Keshav-Jora",display:"github.com/Keshav-Jora"},
     {label:"X",iconAsset:"assets/brand-icons/x.svg",href:"https://x.com/keshav_jora",display:"@keshav_jora"},
-    {label:"Medium",iconAsset:"assets/brand-icons/medium.svg",href:"https://medium.com/@kesujora01",display:"medium.com/@kesujora01"},
+    {label:"Medium",iconAsset:"assets/brand-icons/medium.svg",href:"https://medium.com/@keshavjora",display:"medium.com/@keshavjora"},
     {label:"Resume",iconAsset:"assets/pdf-mark.svg",href:"Keshav_Jora_SaaS_Internship_Resume.pdf",display:"Download resume / PDF"}
   ]
 };
